@@ -21,3 +21,5 @@ const arr = new Set<number>(nums);
 if(arr.size === nums.length)return false; else return true
 
 }
+
+//I'd default to the Set for O(n) time. If memory were constrained and mutating the input was acceptable, I'd sort in place for O(1) extra space, at the cost of O(n log n) time.
