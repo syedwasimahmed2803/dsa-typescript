@@ -7,6 +7,12 @@
  *
  * Time:  O(?)   Space: O(?)
  */
+
+const nums = [1, 2, 3, 1]
 export function containsDuplicate(nums: number[]): boolean {
-  throw new Error("Not implemented yet");
+  nums.sort((a, b) => a - b);
+  for(let i =0; i<nums.length; i++){
+if(nums[i]==nums[i+1]){return true}
+  }
+  return false;
 }
