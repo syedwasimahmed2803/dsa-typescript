@@ -9,5 +9,15 @@
  * Time:  O(?)   Space: O(?)
  */
 export function groupAnagrams(strs: string[]): string[][] {
-  throw new Error("Not implemented yet");
+const group = new Map<string, string[]>();
+  for(const word of strs){
+    const sorted: string = word.split("").sort().join("");
+    const list = group.get(sorted);
+    if(list){
+      list.push(word)
+    }else{
+group.set(sorted, [word])
+    }
+  }
+  return [...group.values()]
 }
