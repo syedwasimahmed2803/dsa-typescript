@@ -6,6 +6,8 @@ then compare approaches.
 
 ## Run
 
+Always run commands from the repo root (`dsa-typescript/`), not from inside a day folder.
+
 ```bash
 npm install
 npm test                 # all days
@@ -23,6 +25,10 @@ npm run typecheck
 
 ## Progress
 
-| Day | Topic | Problems | Done |
-| --- | --- | --- | --- |
-| 01 | Arrays & hashing | Two Sum, Contains Duplicate, Valid Anagram, Group Anagrams | [ ] |
+Each folder is the day the problems were actually solved. Topic notes live in the day the topic started.
+
+| Day | Date | Topic | Problems | Notes | Done |
+| --- | --- | --- | --- | --- | --- |
+| 01 | Dec 2 | Arrays & hashing | Contains Duplicate, Two Sum, Valid Anagram | `day-01/NOTES.md` | [x] |
+| 02 | Dec 3 | Hashing, then two pointers | Group Anagrams, Two Sum II (sorted) | `day-02/NOTES.md` (two pointers) | [x] |
+| 03 | Dec 4 | Two pointers | Valid Palindrome (2 versions), Container With Most Water | `day-03/NOTES.md` | [ ] |
