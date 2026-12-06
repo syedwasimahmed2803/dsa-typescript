@@ -10,5 +10,15 @@
  * Time:  O(?)   Space: O(?)
  */
 export function lengthOfLongestSubstring(s: string): number {
-  throw new Error("Not implemented yet");
+  let left = 0, best =0;
+  const set = new Set();
+  for(let i = 0; i<=s.length-1;i++){
+while(set.has(s[i])){
+  set.delete(s[left]);
+  left++;
+}
+set.add(s[i]);
+best = Math.max(best, i-left+1)
+  }
+  return best;
 }
