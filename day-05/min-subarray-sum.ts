@@ -12,13 +12,12 @@
 export function minSubArrayLen(target: number, nums: number[]): number {
   let sum=0, left=0, best = Infinity;
   for(let i=0;i<nums.length;i++){
-       sum=sum+nums[i]!;
+   sum=sum+nums[i]!;
    while(sum>=target){
     best = Math.min(best, i-left+1)
     sum=sum-nums[left]!;
     left++;
    }
-
   }
   return best === Infinity ? 0 : best;   
 }

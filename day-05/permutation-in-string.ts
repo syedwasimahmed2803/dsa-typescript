@@ -11,5 +11,11 @@
  * Time:  O(?)   Space: O(?)
  */
 export function checkInclusion(s1: string, s2: string): boolean {
-  throw new Error("Not implemented yet");
+const target: string = s1.split("").sort().join("");
+for(let i=0;i<=s2.length - s1.length;i++){
+ const windowStr = s2.slice(i, i + s1.length);       // the k letters starting at i
+    const sortedWindow = windowStr.split("").sort().join("");
+if(sortedWindow === target)return true
+}
+return false;
 }
