@@ -12,23 +12,25 @@
  * You can assume pop, top and getMin are never called on an empty stack.
  */
 export class MinStack {
-  constructor() {
-    // TODO: set up whatever arrays you need
-  }
+     private values: number[] = [];
+      private mins: number[] = [];
 
   push(val: number): void {
-    throw new Error("Not implemented yet");
+    this.values.push(val);
+    const currentMin = this.mins.length === 0 ? val : this.mins.at(-1)!;
+  this.mins.push(Math.min(val, currentMin))
   }
 
   pop(): void {
-    throw new Error("Not implemented yet");
+   this.values.pop();
+   this.mins.pop();
   }
 
   top(): number {
-    throw new Error("Not implemented yet");
+    return this.values.at(-1);
   }
 
   getMin(): number {
-    throw new Error("Not implemented yet");
+    return this.mins.at(-1);
   }
 }
